@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src blob:; connect-src 'none'"
+    />
+    <title>Endless Street</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        background: #080e11;
+        color: #edf6f5;
+        font: 14px system-ui;
+      }
+      canvas {
+        display: block;
+      }
+      details {
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        z-index: 3;
+        max-height: 88vh;
+        overflow: auto;
+        max-width: calc(100vw - 32px);
+        border: 1px solid #518081;
+        background: #081416ed;
+        border-radius: 14px;
+        box-shadow: 0 12px 40px #0005;
+      }
+      summary {
+        cursor: pointer;
+        padding: 12px 18px;
+        font-weight: 600;
+        color: #87fbe6;
+      }
+      section {
+        padding: 0 18px 16px;
+        width: min(310px, 85vw);
+        display: grid;
+        gap: 12px;
+      }
+      label,
+      div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      button,
+      input::file-selector-button,
+      input[type="number"] {
+        background: #163235;
+        border: 1px solid #3c6062;
+        color: inherit;
+        padding: 8px 11px;
+        border-radius: 7px;
+        cursor: pointer;
+      }
+      input {
+        accent-color: #73efd7;
+        max-width: 100%;
+        color: inherit;
+      }
+      input[type="range"] {
+        width: 49%;
+      }
+      input[type="number"] {
+        width: 100px;
+      }
+      button:hover,
+      summary:hover {
+        color: white;
+        background: #225054;
+      }
+      small {
+        line-height: 1.55;
+        color: #a6c4c6;
+      }
+      output {
+        color: #8bf8de;
+        line-height: 1.4;
+      }
+      #error {
+        position: fixed;
+        top: 15%;
+        left: 10%;
+        max-width: 75%;
+        background: #39162a;
+        z-index: 5;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas aria-label="Point cloud walk and overhead camera"></canvas>
+    <details>
+      <summary>Controls</summary>
+      <section>
+        <div>
+          <button id="pause">Pause</button><button id="reset">Reset</button
+          ><button id="demo">Demo</button>
+        </div>
+        <label
+          >Speed<input
+            id="speed"
+            type="range"
+            min="0.2"
+            max="4"
+            step="0.1"
+            value="1.5"
+        /></label>
+        <label
+          >Dust density<input
+            id="density"
+            type="range"
+            min="0"
+            max="0.3"
+            step="0.002"
+            value="0.052"
+        /></label>
+        <label
+          >Grain size<input
+            id="size"
+            type="range"
+            min="0.5"
+            max="4"
+            step="0.1"
+            value="1"
+        /></label>
+        <label
+          >Dust colour<input id="color" type="color" value="#61b8ad"
+        /></label>
+        <label
+          >Route seed<input
+            id="seed"
+            type="number"
+            min="0"
+            max="999999"
+            value="55"
+        /></label>
+        <label>Overhead view<input id="split" type="checkbox" checked /></label>
+        <label>Show labels<input id="labels" type="checkbox" checked /></label>
+        <label for="source">Open video or .street scene</label>
+        <input id="source" type="file" accept="video/*,.street" />
+        <small
+          >Video wraps onto a simple street. For estimated depth, load a .street
+          file. Nothing leaves this browser.</small
+        >
+        <button id="save">Save scene</button>
+        <button id="record">Record 20 s · MP4</button>
+        <output role="status">Demo · generated locally</output>
+      </section>
+    </details>
+    <p id="error" role="alert"></p>
+    <script>
+      window.addEventListener(
+        "error",
+        (e) =>
+          (document.getElementById("error").textContent =
+            e.message + " — Check WebGL 2 support."),
+      );
+    </script>
+    <!-- bundle -->
+  </body>
+</html>

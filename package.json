@@ -1,0 +1,15 @@
+{
+  "name": "endless-street",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test scene.test.mjs",
+    "smoke": "node browser.mjs",
+    "export": "node export.mjs"
+  },
+  "dependencies": {"three": "0.187.0"},
+  "devDependencies": {"esbuild": "0.28.2", "playwright": "1.66.0"}
+}
