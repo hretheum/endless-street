@@ -4,6 +4,12 @@
 
 Walk through a street of coloured points. Shops take shape in a cloud of dust ahead of you and dissolve behind you. The second camera shows how a short street can last forever.
 
+[![Street-level view on the left and the same street forming and dissolving on the right](split.jpg)](https://github.com/hretheum/endless-street/raw/refs/heads/main/street-split.mp4)
+
+[▶ Watch the split-screen experiment · 20 s · 1080p](https://github.com/hretheum/endless-street/raw/refs/heads/main/street-split.mp4)
+
+The demo generates its own shops. The video and still are outside the code and guide licences. Source footage — [Efrem Efre · Pexels](https://www.pexels.com/video/silent-night-walk-through-illuminated-city-36462240/).
+
 ## Start here
 
 1. On GitHub choose **Code → Download ZIP** and unzip it. Or download just [Endless-Street.html](Endless-Street.html) using **Download raw file**.
@@ -67,3 +73,7 @@ The second export assumes you already saved `walk.street`. Pick new output names
 If you see a blank page, open **Endless-Street.html**, not the template or a GitHub preview. Check WebGL 2 and hardware acceleration. For stutter, disable the overhead camera or shrink the window. If decoding fails, try H.264 MP4. If a scene fails to load, try a freshly saved file under 64 MiB. Keep original footage elsewhere.
 
 Inspired by [Philipp Henkel’s Splat & Pointcloud](https://www.instagram.com/p/Dg7m4HCo9g4/). Three.js is bundled under its MIT licence. Optional software and model weights have separate terms. Only use footage you have permission to process and share.
+
+## Licensing
+
+[MIT](LICENSE) covers the project code, including examples. The [guides are CC BY 4.0](LICENSE-DOCS.md). See [third-party notices](THIRD-PARTY.md) for Three.js and optional tools.

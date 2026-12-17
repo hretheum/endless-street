@@ -4,13 +4,19 @@
 
 Idziesz ulicą z kolorowych punktów. Przed tobą sklepy wyłaniają się z pyłu, za plecami rozpadają się na drobiny. W drugim oknie widać z góry, jak z kilku odcinków powstaje spacer bez końca.
 
+[![Po lewej spacer, po prawej powstawanie i zanikanie tej samej ulicy z góry](split.jpg)](https://github.com/hretheum/endless-street/raw/refs/heads/main/street-split.mp4)
+
+[▶ Zobacz eksperyment z dwóch kamer · 20 s · 1080p](https://github.com/hretheum/endless-street/raw/refs/heads/main/street-split.mp4)
+
+Demo rysuje własne witryny. Film i kadr pozostają poza licencjami kodu i poradników. Nagranie źródłowe — [Efrem Efre · Pexels](https://www.pexels.com/video/silent-night-walk-through-illuminated-city-36462240/).
+
 ## Pierwszy spacer
 
 1. Na GitHubie wybierz **Code → Download ZIP** i rozpakuj archiwum. Możesz też pobrać sam [Endless-Street.html](Endless-Street.html) przyciskiem **Download raw file**.
 2. Kliknij dwukrotnie **Endless-Street.html**. Użyj aktualnej przeglądarki komputerowej z WebGL 2 i akceleracją graficzną. Spacer ruszy od razu, nawet bez internetu. Nie potrzebujesz konta, serwera, instalatora ani klucza API.
 3. W prawym dolnym rogu rozwiń **Controls**. Kliknij **Pause**, wyłącz **Overhead view** i wybierz **Resume**. Ustaw **Route seed** na 73, żeby zmienić kolejność sklepów.
 
-Wszystkie dziewięć odcinków demonstracyjnych powstaje w kodzie. Paczka nie zawiera filmu z eksperymentu, wag modeli ani danych do kalibracji. Odtwarzacz działa lokalnie, bez połączeń z siecią i bez analityki.
+Wszystkie dziewięć odcinków demonstracyjnych powstaje w kodzie. Paczka nie zawiera źródłowego nagrania spaceru, wag modeli ani danych do kalibracji. Odtwarzacz działa lokalnie, bez połączeń z siecią i bez analityki.
 
 ## Własny film
 
@@ -67,3 +73,7 @@ Drugi eksport zakłada, że masz zapisany plik `walk.street`. Wybieraj nowe nazw
 Przy pustym ekranie sprawdź, czy otwierasz **Endless-Street.html** z dysku. Podgląd na GitHubie i szablon nie uruchamiają spaceru. Sprawdź WebGL 2 i akcelerację graficzną. Jeśli obraz się zacina, wyłącz drugą kamerę lub zmniejsz okno. Przy błędzie odczytu wideo spróbuj MP4 z H.264. Jeśli scena się nie otwiera, zapisz ją ponownie. Limit wynosi 64 MiB. Oryginały nagrań przechowuj osobno.
 
 Inspiracja — [Splat & Pointcloud Philippa Henkela](https://www.instagram.com/p/Dg7m4HCo9g4/). W pliku HTML znajdziesz licencję MIT biblioteki Three.js. Dodatkowe narzędzia i wagi modeli mają własne warunki użycia. Korzystaj z nagrań, do których masz odpowiednie prawa.
+
+## Licencje
+
+Kod projektu i przykłady udostępniamy na licencji [MIT](LICENSE), a poradniki na [CC BY 4.0](LICENSE-DOCS.md). Sprawdź też [warunki korzystania z Three.js i narzędzi opcjonalnych](THIRD-PARTY.md).
